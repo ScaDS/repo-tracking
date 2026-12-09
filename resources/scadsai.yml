@@ -9993,4 +9993,18 @@ resources:
   submission_date: '2026-11-12T19:20:07.370889'
   type: GitHub Repository
   url: https://github.com/foerster-finsternis/it-kb-agentic-skeleton
-  
+  - authors:
+  - Robert Haase
+  description: ''
+  name: slidedesk-slide-type-classifier
+  publication_date: '2026-12-07'
+  tags:
+  - image-classification
+  - powerpoint
+  - pytorch
+  - slidedesk
+  - slides
+  type: Model
+  url: https://huggingface.co/haesleinhuepf/slidedesk-slide-type-classifier
+  num_downloads: 13
+  submission_date: '2026-12-09T01:06:15.874782'
