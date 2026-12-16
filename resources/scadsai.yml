@@ -9993,4 +9993,127 @@ resources:
   submission_date: '2026-11-12T19:20:07.370889'
   type: GitHub Repository
   url: https://github.com/foerster-finsternis/it-kb-agentic-skeleton
-  
+  - authors:
+  - autmoate99
+  description: ''
+  name: cactus-needle2-calendar-write-dt
+  publication_date: '2026-09-11'
+  tags:
+  - base_model:Cactus-Compute/needle2
+  - base_model:finetune:Cactus-Compute/needle2
+  - cactus-needle
+  - calendar
+  - de
+  - edge
+  - german
+  - needle
+  - on-device
+  - tool-calling
+  type: Model
+  url: https://huggingface.co/autmoate/cactus-needle2-calendar-write-dt
+  license: apache-2.0
+  num_downloads: 0
+  submission_date: '2026-12-16T07:15:52.583753'
+- authors:
+  - autmoate99
+  description: ''
+  name: cactus-needle2-calendar-read-dt
+  publication_date: '2026-09-11'
+  tags:
+  - base_model:Cactus-Compute/needle2
+  - base_model:finetune:Cactus-Compute/needle2
+  - cactus-needle
+  - calendar
+  - de
+  - edge
+  - german
+  - needle
+  - on-device
+  - tool-calling
+  type: Model
+  url: https://huggingface.co/autmoate/cactus-needle2-calendar-read-dt
+  license: apache-2.0
+  num_downloads: 0
+  submission_date: '2026-12-16T07:15:52.758432'
+- authors:
+  - autmoate99
+  description: ''
+  name: cactus-needle2-reminder-dt
+  publication_date: '2026-09-11'
+  tags:
+  - base_model:Cactus-Compute/needle2
+  - base_model:finetune:Cactus-Compute/needle2
+  - cactus-needle
+  - calendar
+  - de
+  - edge
+  - german
+  - needle
+  - on-device
+  - tool-calling
+  type: Model
+  url: https://huggingface.co/autmoate/cactus-needle2-reminder-dt
+  license: apache-2.0
+  num_downloads: 0
+  submission_date: '2026-12-16T07:15:52.936642'
+- authors:
+  - autmoate99
+  description: ''
+  name: cactus-needle3-calendar
+  publication_date: '2026-09-23'
+  tags:
+  - base_model:Cactus-Compute/needle3
+  - base_model:finetune:Cactus-Compute/needle3
+  - cactus-needle
+  - calendar
+  - de
+  - function-calling
+  - multi-call
+  - needle
+  - on-device
+  - tool-calling
+  type: Model
+  url: https://huggingface.co/autmoate/cactus-needle3-calendar
+  license: apache-2.0
+  num_downloads: 0
+  submission_date: '2026-12-16T07:15:53.269072'
+- authors:
+  - autmoate99
+  description: ''
+  name: needle2-r16-e8-s42
+  publication_date: '2026-10-05'
+  tags:
+  - base_model:Cactus-Compute/needle2
+  - base_model:finetune:Cactus-Compute/needle2
+  - cactus-needle
+  - calendar
+  - de
+  - email
+  - function-calling
+  - needle
+  - on-device
+  - tool-calling
+  type: Model
+  url: https://huggingface.co/autmoate/needle2-r16-e8-s42
+  license: mit
+  num_downloads: 0
+  submission_date: '2026-12-16T07:15:53.443427'
+- authors:
+  - autmoate99
+  description: ''
+  name: lawam-coffee-210ep
+  publication_date: '2026-12-11'
+  tags:
+  - base_model:finetune:jialei02/lawam-pretrain-lerobot
+  - base_model:jialei02/lawam-pretrain-lerobot
+  - dataset:autmoate/coffee_task_by_task_1_put_mug_large_210ep
+  - imitation-learning
+  - lawam
+  - lerobot
+  - robotics
+  - so100
+  - vision-language-action
+  type: Model
+  url: https://huggingface.co/autmoate/lawam-coffee-210ep
+  num_downloads: 26
+  submission_date: '2026-12-16T07:15:53.614509'
